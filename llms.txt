@@ -1,0 +1,25 @@
+# SOBHA Rivana
+
+Official-style landing page for SOBHA Rivana at Sector 1, Greater Noida West (Noida Extension), Uttar Pradesh.
+
+## Project
+- Name: SOBHA Rivana
+- Location: Sector 1, Greater Noida West, Uttar Pradesh, India
+- Developer: SOBHA Limited
+- Pricing: Confirm BSP and other charges with authorised SOBHA sales (on-site copy uses “pricing on request”).
+
+## Key details
+- Premium 3 & 4 BHK residences
+- Master-planned campus with clubhouse, pool, landscaped greens, sports and kids’ zones, 24x7 security
+- Hero uses artist's impression elevation PNGs (twilight + night); floor-plan thumbnails exported from the official floor plans PDF
+
+## Canonical URL
+- https://sobharivanasector1.in/
+
+## Important pages
+- Home: https://sobharivanasector1.in/
+- Sitemap: https://sobharivanasector1.in/sitemap.xml
+- Robots: https://sobharivanasector1.in/robots.txt
+
+## Contact
+- Phone: +91-9897177500
